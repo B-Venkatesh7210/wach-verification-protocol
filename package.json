@@ -1,0 +1,38 @@
+{
+  "name": "wach-validation-router",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MVP validation router and trust view on top of ERC-8004 Validation Registry for Wach AI DevRel assignment.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "api": "node dist/api-server.js",
+    "api:dev": "ts-node src/api-server.ts",
+    "request:dev": "ts-node src/scripts/submitValidationRequest.ts",
+    "trust": "node dist/index.js trust",
+    "trust:dev": "ts-node src/index.ts trust",
+    "test": "echo \"No tests implemented yet\"",
+    "lint": "echo \"No lint configuration yet\""
+  },
+  "dependencies": {
+    "@quillai-network/mandates-core": "0.1.6",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.0",
+    "ethers": "^6.13.0",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

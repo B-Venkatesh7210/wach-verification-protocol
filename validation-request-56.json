@@ -1,0 +1,40 @@
+{
+  "agentId": "56",
+  "mandate": {
+    "mandateId": "01J9X9A3T3DMD3M3CYAJW1Y0SZ",
+    "version": "0.1.0",
+    "client": "eip155:84532:0x0000000000000000000000000000000000000001",
+    "server": "eip155:84532:0x0000000000000000000000000000000000000002",
+    "createdAt": "2026-03-14T12:00:00.000Z",
+    "deadline": "2026-03-14T12:10:00.000Z",
+    "intent": "Swap 338 rfUSDC for BOOMR on Base Sepolia",
+    "core": {
+      "kind": "swap@1",
+      "payload": {
+        "chainId": 84532,
+        "tokenIn": "0x04eafa8141f06ff882b5aa21064ccbd9e48dfbb8",
+        "tokenOut": "0xc95d60e77c72a299070bfb7a58998b32d2649db6",
+        "amountIn": "338",
+        "minOut": "186.279038625694335394",
+        "recipient": "0x05E73354cfDd6745c338b50BCFdFa3Aa6Fa03408",
+        "deadline": ""
+      }
+    },
+    "signatures": {
+      "clientSignature": "0x00",
+      "serverSignature": "0x00"
+    }
+  },
+  "receipt": {
+    "kind": "swap@1",
+    "swap": {
+      "txHash": "0xba612996336ab42215061360fed8e0055517cbb16a1e6b81e96ae0a1d4874784",
+      "chainId": 84532,
+      "tokenIn": "0x04eafa8141f06ff882b5aa21064ccbd9e48dfbb8",
+      "tokenOut": "0xc95d60e77c72a299070bfb7a58998b32d2649db6",
+      "amountInExecuted": "338",
+      "amountOutReceived": "186.279038625694335394",
+      "recipient": "0x05E73354cfDd6745c338b50BCFdFa3Aa6Fa03408"
+    }
+  }
+}
